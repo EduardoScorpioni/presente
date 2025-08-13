@@ -106,7 +106,7 @@
 <script>
     
     function atualizarContador() {
-        const inicio = new Date("2025-02-14T00:00:00");
+        const inicio = new Date("2024-11-16T00:00:00");
         const agora = new Date();
         const diferenca = agora - inicio;
 
@@ -116,7 +116,7 @@
         const segundos = Math.floor((diferenca / 1000) % 60);
 
         document.getElementById("contador").innerHTML =
-            `${dias} dias, ${horas} horas, ${minutos} minutos e ${segundos} segundos desde 14/02/2025`;
+            `${dias} dias, ${horas} horas, ${minutos} minutos e ${segundos} segundos desde 16/11/2024`;
     }
     setInterval(atualizarContador, 1000);
 
